@@ -1,0 +1,27 @@
+@import "tailwindcss";
+
+:root {
+  color-scheme: dark;
+}
+
+@theme inline {
+  --font-sans: var(--font-primary);
+  --color-iceem-100: #e4f3ff;
+  --color-iceem-300: #7dc9ff;
+  --color-iceem-500: #0098ff;
+  --color-iceem-600: #0076cc;
+  --color-iceem-900: #001a33;
+}
+
+body {
+  font-family: var(--font-primary), "Segoe UI", system-ui, sans-serif;
+  background: radial-gradient(circle at top right, rgba(0, 152, 255, 0.18), transparent 45%),
+    radial-gradient(circle at bottom left, rgba(0, 66, 128, 0.35), rgba(2, 6, 23, 0.98) 58%);
+  min-height: 100vh;
+}
+
+.glass-card {
+  backdrop-filter: blur(18px);
+  background-image: radial-gradient(circle at 10% 20%, rgba(0, 118, 204, 0.18), rgba(4, 20, 38, 0.92));
+  border: 1px solid rgba(148, 163, 184, 0.12);
+}
